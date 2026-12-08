@@ -1,0 +1,12 @@
+DALE CÓRDOBA — PROTOTIPO INTEGRAL 3.0
+
+PARA PROBAR: descomprimir toda la carpeta ZIP y abrir index.html en Chrome o Edge. El HTML es autónomo.
+PARA DESARROLLAR: abrir codigo_editable/index.html; editar app.js y estilos.css. No hace falta instalar dependencias. No editar el HTML autónomo y la versión separada simultáneamente: son dos representaciones del mismo prototipo.
+
+Ingreso: elegir consumidor, actividad comercial o Administración (acceso de demostración). En comercio, usar el negocio ficticio ya registrado. En Administración, el escritorio incluye accesos de prueba a ambos sectores. Código de correo ficticio 123456.
+
+PRUEBAS: solicitar un plan desde Comercio, simular la solicitud, abrir Administración > Gestiones, indicar referencia ficticia, importe y verificar; activar. Regresar a Comercio. Crear un anuncio con descripción, fechas y declaración aceptada; verificar en Consumidor > Inicio. Desde el perfil iniciar reclamo y gestionarlo en Administración > Reclamos.
+
+IMPORTANTE: datos ficticios, cambios en memoria durante la sesión; recargar reinicia. No usar datos sensibles ni dinero real. Los permisos, identidad, pagos, WhatsApp, mapas, notificaciones, facturación, seguridad y respaldos son demostraciones locales; no hay servidor ni conexión real. La titularidad de producción requiere autenticación y autorización de servidor. La exportación JSON no es una copia de seguridad de producción.
+
+Se conserva el diseño y código de la versión 2.0 y se añade el centro administrativo. Algunos módulos muestran formularios y registros simplificados, no sistemas completos. Las prestaciones de IA y la venta de publicidad dentro de DALE quedan para segunda etapa.
